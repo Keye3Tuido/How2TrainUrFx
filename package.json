@@ -1,0 +1,14 @@
+{
+  "name": "how2trainurfx",
+  "private": true,
+  "scripts": {
+    "build": "vitepress build",
+    "dev": "vitepress dev",
+    "preview": "vitepress preview"
+  },
+  "devDependencies": {
+    "@mdit/plugin-katex": "1.2.1",
+    "katex": "0.19.1",
+    "vitepress": "1.6.4"
+  }
+}
