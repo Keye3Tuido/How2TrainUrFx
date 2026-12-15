@@ -10,7 +10,8 @@
 4. [周期铺图与自相似](chapters/04-periodicity.md) · 坐标回卷、无限等值线和等比嵌套。
 5. [填充、虚线与插值](chapters/05-patterns-and-interpolation.md) · 用条件限制纹理和线段，从给定点构造多项式。
 6. [函数棋的窄平台解法](chapters/06-function-chess.md) · 为每个目标格选一个横坐标和高度，用窄闸门组成单个函数。
-7. [无加减对数的指示函数](chapters/07-restricted-indicators.md) · 用高斯窄峰编码高度，用乘积合成并截取定义域。
+7. [不用加法、减法和对数构造指示函数](chapters/07-restricted-indicators.md) · 用高斯窄峰编码高度，用乘积合成并截取定义域。
+8. [待研究 · 从形状到方程，再从方程到形状](chapters/08-inverse-geometry.md) · 从参考点画出星星与桃心，用[十种数学工具](chapters/08-inverse-geometry.md#十种数学工具)构造和变换轮廓，反求参数并估计误差。
 
 把隐式方程写成 $F(x,y)=0$ 可以画出轮廓，写成 $F(x,y)\le 0$ 可以填充指定一侧。各章例子给出函数、参数和预期图形，三角函数统一使用弧度。
 

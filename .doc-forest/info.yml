@@ -1,6 +1,6 @@
 schema_version: "1.0"
 purpose: "为读者提供驯函手册的索引和示例入口"
-contents_summary: "从几何变形与图形组合展开到受限函数构造"
+contents_summary: "从几何变形与图形组合展开到受限函数构造、特征参数化与逆向构造"
 files:
   - name: "README.md"
     purpose: "章节入口、记号约定和示例预览"

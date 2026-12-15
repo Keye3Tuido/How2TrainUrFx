@@ -1,3 +1,6 @@
 schema_version: "1.0"
 purpose: "讲解图形构造方法，提供可复现的公式和参数"
-contents_summary: "包含换轴、逻辑门、融合、周期、纹理与插值、函数棋两种构造"
+contents_summary: "包含换轴、逻辑门、融合、周期、纹理与插值、函数棋两种构造，以及从轮廓反求方程的研究"
+files:
+  - name: "08-inverse-geometry.md"
+    purpose: "以十种数学工具构造轮廓，说明取点、闭合、距离和反推误差"

@@ -12,7 +12,7 @@ $$
 
 再画 $F(R_3(x),R_3(y))=0$。桃心会以横、纵间隔 3 重复。只替换一个坐标，可以得到一排或一列。周期小于模板所占范围时，基本单元的边界会裁掉图案。
 
-用 $\operatorname{floor}$ 可把基本区间改为 $[0,T)$，用 $\operatorname{ceil}$ 则改为 $(-T,0]$。需要由三角函数实现回卷时，可以用
+半整数的舍入约定会影响拼缝。要让每个单元都取 $[-T/2,T/2)$，可写成 $t-T\lfloor t/T+1/2\rfloor$。用 $t-T\lfloor t/T\rfloor$ 可把基本区间改为 $[0,T)$，用 $t-T\lceil t/T\rceil$ 则改为 $(-T,0]$。需要由三角函数实现回卷时，可以用
 
 $$
 R_T(t)=\frac{T}{\pi}\arctan\left(\tan\frac{\pi t}{T}\right).
